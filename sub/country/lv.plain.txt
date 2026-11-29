@@ -1,1 +1,1 @@
-vless://af74ebba-45ac-42de-93ad-795239baa870@136.234.179.41:443?security=tls&fp=chrome&sni=v9.timama.globalinetforallalwaysandneverbanyoubelieveme.com&type=ws&headerType=none&path=/v9-timama-globalinetforallalwaysandneverbanyoubelieveme-com-ws#1.🇱🇻 GeminiRoute
+vless://5c22376c-beb2-441d-a5b6-cc91e996af49@194.156.117.6:443/?type=grpc&encryption=none&flow=&serviceName=v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com&security=tls&sni=v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2,http/1.1&fp=chrome#1.🇱🇻 GeminiRoute
