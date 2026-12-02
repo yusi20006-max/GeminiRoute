@@ -1,1 +1,1 @@
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@82.117.225.12:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#1.🇦🇺 GeminiRoute
+vless://a2fe6247-e0af-33e4-ffc8-32102454c573@xray-e2vfrajc-workspace-obdg27.cloady.io:443?path=/a1d5764573bf8925&security=tls&encryption=none&insecure=0&host=xray-e2vfrajc-workspace-obdg27.cloady.io&type=ws&allowInsecure=0&sni=xray-e2vfrajc-workspace-obdg27.cloady.io#1.🇦🇺 GeminiRoute
