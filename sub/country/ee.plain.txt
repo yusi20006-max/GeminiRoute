@@ -1,1 +1,1 @@
-vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?encryption=none&mode=auto&path=/810011f9c542&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&security=reality&sid=14605d12bfd95119&sni=ee1.setlocation.top&spx=/&type=xhttp&fp=chrome#1.🇪🇪 GeminiRoute
+vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@85.209.129.88:48291?encryption=none&fp=&mode=packet-up&path=/&pbk=8KvoPo74Y7G3V5nBsebZaXKyFQCZ7XpyE4gL0PeGB0c&security=reality&sid=ed2356&sni=sub4.newvpnsubscribe.cfd&type=xhttp#1.🇪🇪 GeminiRoute
