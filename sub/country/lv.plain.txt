@@ -1,1 +1,2 @@
-vless://b2770e22-06dd-49e0-bc94-b993de8673cf@185.230.136.79:49895?encryption=none&security=reality&sni=nvplm.stg.nvidia.com&fp=chrome&pbk=WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI&sid=3b&spx=/b3f2fa7448676a1&type=tcp&headerType=none#1.🇱🇻 GeminiRoute
+vless://dcf8afe4-f082-43cd-9c7e-efabc25fa905@ProxyIP.LV.CMLiussss.net:443?encryption=none&type=ws&path=/pyip=ProxyIP.LV.CMLiussss.net&host=aiyawoqushangtoule.dpdns.org&security=tls&sni=aiyawoqushangtoule.dpdns.org&fp=chrome#1.🇱🇻 GeminiRoute
+vless://b2770e22-06dd-49e0-bc94-b993de8673cf@185.230.136.79:49895?encryption=none&security=reality&sni=nvplm.stg.nvidia.com&fp=chrome&pbk=WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI&sid=3b&spx=/b3f2fa7448676a1&type=tcp&headerType=none#2.🇱🇻 GeminiRoute
