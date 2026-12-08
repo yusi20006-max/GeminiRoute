@@ -1,82 +1,77 @@
 {
-  "generated_at": "2026-12-07T23:20:26.410599+00:00",
+  "generated_at": "2026-12-08T08:37:46.631136+00:00",
   "funnel": {
-    "collected": 7266,
-    "after_dedup": 3812,
-    "after_pre_validation": 3560,
-    "after_connectivity": 1710,
-    "after_gemini": 282
+    "collected": 7171,
+    "after_dedup": 3697,
+    "after_pre_validation": 2650,
+    "after_connectivity": 830,
+    "after_gemini": 239
   },
-  "gemini_success_rate": 0.1762,
-  "average_latency_ms": 158.0,
+  "gemini_success_rate": 0.288,
+  "average_latency_ms": 291.49,
   "nodes_by_country": {
-    "us": 73,
-    "nl": 53,
-    "de": 32,
-    "sg": 14,
-    "fr": 13,
-    "pl": 12,
-    "jp": 11,
-    "fi": 9,
+    "us": 59,
+    "nl": 38,
+    "de": 36,
+    "fr": 16,
+    "jp": 10,
+    "fi": 10,
     "gb": 8,
     "se": 8,
-    "ca": 6,
+    "sg": 7,
+    "pl": 7,
+    "ch": 5,
+    "ee": 5,
+    "tr": 5,
     "in": 5,
-    "ch": 4,
-    "tr": 4,
-    "ae": 3,
-    "kr": 3,
-    "lt": 3,
-    "ee": 3,
-    "no": 2,
+    "hk": 4,
+    "no": 3,
     "br": 2,
+    "ae": 2,
     "bg": 2,
-    "kz": 2,
-    "hk": 2,
     "th": 1,
-    "by": 1,
-    "cl": 1,
-    "ro": 1,
+    "ca": 1,
+    "kr": 1,
     "at": 1,
-    "gr": 1,
-    "es": 1,
-    "vn": 1
+    "lv": 1,
+    "kz": 1,
+    "ro": 1
   },
   "sources": [
     {
       "name": "barry-far-vless",
-      "contributed": 2829,
-      "reachable": 1372,
-      "gemini_ok": 199,
-      "yield": 0.0703
+      "contributed": 2045,
+      "reachable": 640,
+      "gemini_ok": 170,
+      "yield": 0.0831
     },
     {
       "name": "barry-far-vmess",
-      "contributed": 244,
-      "reachable": 145,
-      "gemini_ok": 79,
-      "yield": 0.3238
+      "contributed": 203,
+      "reachable": 107,
+      "gemini_ok": 64,
+      "yield": 0.3153
     },
     {
       "name": "matinghanbari-vless",
-      "contributed": 117,
-      "reachable": 64,
-      "gemini_ok": 25,
-      "yield": 0.2137
+      "contributed": 122,
+      "reachable": 59,
+      "gemini_ok": 16,
+      "yield": 0.1311
     },
     {
       "name": "barry-far-trojan",
-      "contributed": 180,
-      "reachable": 118,
-      "gemini_ok": 2,
-      "yield": 0.0111
+      "contributed": 91,
+      "reachable": 28,
+      "gemini_ok": 3,
+      "yield": 0.033
     },
     {
       "name": "matinghanbari-trojan",
-      "contributed": 266,
-      "reachable": 62,
-      "gemini_ok": 1,
-      "yield": 0.0038
+      "contributed": 255,
+      "reachable": 34,
+      "gemini_ok": 0,
+      "yield": 0.0
     }
   ]
 }
