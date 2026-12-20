@@ -1,1 +1,2 @@
 vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#1.🇮🇳 GeminiRoute
+vmess://eyJ2IjoiMiIsInBzIjoiMi7wn4eu8J+HsyBHZW1pbmlSb3V0ZSIsImFkZCI6IjE1Mi42Ny44LjIwNSIsInBvcnQiOiI4MCIsImlkIjoiOWRiNGM3MDgtYWVmOC00MzU5LTgyMWItMzhlNDc5OTBiZTBkIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwiaG9zdCI6ImluLTE1Mi42Ny44LjIwNS0wMjAwIn0=
