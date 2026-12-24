@@ -116,22 +116,22 @@ footer { margin-top: 4rem; padding-top: 1.25rem; border-top: 1px solid var(--rul
 <main>
   <div class="masthead">
     <h1>GeminiRoute</h1>
-    <p>scheduled hourly &middot; last run 2026-12-24T03:45:04.073141+00:00</p>
+    <p>scheduled hourly &middot; last run 2026-12-24T11:59:06.434604+00:00</p>
   </div>
 
   <p class="lede">Every hour this collects public proxy configs, asks each one
   from inside its own tunnel where it comes out, and keeps only the ones that
   reach the Gemini API from a country Google serves. Last run:
-  <b>652 of 6,174</b> survived.</p>
+  <b>603 of 6,274</b> survived.</p>
 
   <section>
-    <h2>What happened to the 6,174 collected</h2>
+    <h2>What happened to the 6,274 collected</h2>
     <div class="funnel">
-      <div class="stage"><span>collected</span><span class="track"><span class="fill" style="width:100.0%"></span></span><span class="count">6,174</span></div>
-      <div class="stage"><span>unique</span><span class="track"><span class="fill" style="width:55.64%"></span></span><span class="count">3,435</span></div>
-      <div class="stage"><span>plausible</span><span class="track"><span class="fill" style="width:42.03%"></span></span><span class="count">2,595</span></div>
-      <div class="stage"><span>reachable</span><span class="track"><span class="fill" style="width:18.66%"></span></span><span class="count">1,152</span></div>
-      <div class="stage"><span>verified</span><span class="track"><span class="fill" style="width:10.56%"></span></span><span class="count">652</span></div>
+      <div class="stage"><span>collected</span><span class="track"><span class="fill" style="width:100.0%"></span></span><span class="count">6,274</span></div>
+      <div class="stage"><span>unique</span><span class="track"><span class="fill" style="width:55.51%"></span></span><span class="count">3,483</span></div>
+      <div class="stage"><span>plausible</span><span class="track"><span class="fill" style="width:39.51%"></span></span><span class="count">2,479</span></div>
+      <div class="stage"><span>reachable</span><span class="track"><span class="fill" style="width:15.84%"></span></span><span class="count">994</span></div>
+      <div class="stage"><span>verified</span><span class="track"><span class="fill" style="width:9.61%"></span></span><span class="count">603</span></div>
     </div>
   </section>
 
@@ -139,9 +139,9 @@ footer { margin-top: 4rem; padding-top: 1.25rem; border-top: 1px solid var(--rul
     <h2>Get a link</h2>
     <div class="links">
       <div class="link"><span class="name">best</span><span class="what">the highest scoring, capped at 30</span><span class="n">30 routes</span><button type="button" data-file="sub/best.txt">Copy</button></div>
-      <div class="link"><span class="name">gemini</span><span class="what">everything that passed verification</span><span class="n">652 routes</span><button type="button" data-file="sub/gemini.txt">Copy</button></div>
-      <div class="link"><span class="name">fast</span><span class="what">verified and under 500 ms</span><span class="n">634 routes</span><button type="button" data-file="sub/fast.txt">Copy</button></div>
-      <div class="link"><span class="name">all</span><span class="what">every route tested, verified or not</span><span class="n">1,152 routes</span><button type="button" data-file="sub/all.txt">Copy</button></div>
+      <div class="link"><span class="name">gemini</span><span class="what">everything that passed verification</span><span class="n">603 routes</span><button type="button" data-file="sub/gemini.txt">Copy</button></div>
+      <div class="link"><span class="name">fast</span><span class="what">verified and under 500 ms</span><span class="n">581 routes</span><button type="button" data-file="sub/fast.txt">Copy</button></div>
+      <div class="link"><span class="name">all</span><span class="what">every route tested, verified or not</span><span class="n">994 routes</span><button type="button" data-file="sub/all.txt">Copy</button></div>
     </div>
     <p class="note" style="margin-top:1rem">Paste one into a client's
     subscription field. Every file has a <code>.plain.txt</code> twin that is
@@ -151,18 +151,18 @@ footer { margin-top: 4rem; padding-top: 1.25rem; border-top: 1px solid var(--rul
   <section>
     <h2>Where the verified routes come out</h2>
     <div class="exits">
-      <div class="exit"><span class="place">🇩🇪 de</span><span class="bar" style="width:100.0%"></span><span class="n">153</span></div>
-      <div class="exit"><span class="place">🇺🇸 us</span><span class="bar" style="width:83.01%"></span><span class="n">127</span></div>
-      <div class="exit"><span class="place">🇳🇱 nl</span><span class="bar" style="width:47.71%"></span><span class="n">73</span></div>
-      <div class="exit"><span class="place">🇧🇪 be</span><span class="bar" style="width:28.76%"></span><span class="n">44</span></div>
-      <div class="exit"><span class="place">🇫🇷 fr</span><span class="bar" style="width:25.49%"></span><span class="n">39</span></div>
-      <div class="exit"><span class="place">🇮🇹 it</span><span class="bar" style="width:17.65%"></span><span class="n">27</span></div>
-      <div class="exit"><span class="place">🇸🇪 se</span><span class="bar" style="width:16.34%"></span><span class="n">25</span></div>
-      <div class="exit"><span class="place">🇬🇧 gb</span><span class="bar" style="width:13.73%"></span><span class="n">21</span></div>
-      <div class="exit"><span class="place">🇸🇬 sg</span><span class="bar" style="width:11.76%"></span><span class="n">18</span></div>
-      <div class="exit"><span class="place">🇨🇭 ch</span><span class="bar" style="width:11.11%"></span><span class="n">17</span></div>
-      <div class="exit"><span class="place">🇪🇸 es</span><span class="bar" style="width:7.84%"></span><span class="n">12</span></div>
-      <div class="exit"><span class="place">🇨🇦 ca</span><span class="bar" style="width:6.54%"></span><span class="n">10</span></div>
+      <div class="exit"><span class="place">🇩🇪 de</span><span class="bar" style="width:100.0%"></span><span class="n">140</span></div>
+      <div class="exit"><span class="place">🇺🇸 us</span><span class="bar" style="width:85.0%"></span><span class="n">119</span></div>
+      <div class="exit"><span class="place">🇳🇱 nl</span><span class="bar" style="width:45.71%"></span><span class="n">64</span></div>
+      <div class="exit"><span class="place">🇧🇪 be</span><span class="bar" style="width:27.14%"></span><span class="n">38</span></div>
+      <div class="exit"><span class="place">🇫🇷 fr</span><span class="bar" style="width:26.43%"></span><span class="n">37</span></div>
+      <div class="exit"><span class="place">🇮🇹 it</span><span class="bar" style="width:19.29%"></span><span class="n">27</span></div>
+      <div class="exit"><span class="place">🇸🇪 se</span><span class="bar" style="width:18.57%"></span><span class="n">26</span></div>
+      <div class="exit"><span class="place">🇬🇧 gb</span><span class="bar" style="width:12.86%"></span><span class="n">18</span></div>
+      <div class="exit"><span class="place">🇨🇭 ch</span><span class="bar" style="width:10.71%"></span><span class="n">15</span></div>
+      <div class="exit"><span class="place">🇪🇸 es</span><span class="bar" style="width:8.57%"></span><span class="n">12</span></div>
+      <div class="exit"><span class="place">🇨🇦 ca</span><span class="bar" style="width:7.86%"></span><span class="n">11</span></div>
+      <div class="exit"><span class="place">🇸🇬 sg</span><span class="bar" style="width:7.86%"></span><span class="n">11</span></div>
     </div>
   </section>
 
@@ -171,11 +171,11 @@ footer { margin-top: 4rem; padding-top: 1.25rem; border-top: 1px solid var(--rul
     <table>
       <tr><th>source</th><th>collected</th><th>reachable</th><th>verified</th>
           <th>yield</th></tr>
-      <tr><td>barry-far-vless</td><td>1,899</td><td>766</td><td>375</td><td>19.8%</td></tr>
-      <tr><td>barry-far-vmess</td><td>385</td><td>312</td><td>263</td><td>68.3%</td></tr>
-      <tr><td>matinghanbari-vless</td><td>85</td><td>49</td><td>37</td><td>43.5%</td></tr>
-      <tr><td>barry-far-trojan</td><td>97</td><td>49</td><td>8</td><td>8.2%</td></tr>
-      <tr><td>matinghanbari-trojan</td><td>187</td><td>15</td><td>1</td><td>0.5%</td></tr>
+      <tr><td>barry-far-vless</td><td>1,774</td><td>587</td><td>342</td><td>19.3%</td></tr>
+      <tr><td>barry-far-vmess</td><td>403</td><td>325</td><td>253</td><td>62.8%</td></tr>
+      <tr><td>matinghanbari-vless</td><td>105</td><td>58</td><td>36</td><td>34.3%</td></tr>
+      <tr><td>barry-far-trojan</td><td>77</td><td>23</td><td>6</td><td>7.8%</td></tr>
+      <tr><td>matinghanbari-trojan</td><td>185</td><td>45</td><td>0</td><td>0.0%</td></tr>
     </table>
   </section>
 
@@ -188,7 +188,7 @@ footer { margin-top: 4rem; padding-top: 1.25rem; border-top: 1px solid var(--rul
     two apart.</p>
   </section>
 
-  <footer>263 ms median handshake &middot; <a href="api/stats.json">stats.json</a>
+  <footer>278 ms median handshake &middot; <a href="api/stats.json">stats.json</a>
   &middot; <a href="api/nodes.json">nodes.json</a></footer>
 </main>
 <script>
